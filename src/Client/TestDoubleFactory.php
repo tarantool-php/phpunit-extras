@@ -20,6 +20,12 @@ final class TestDoubleFactory
 {
     public static function createResponse(array $body, array $header = []) : Response
     {
+        $header = array_replace([
+            Keys::CODE => 0,
+            Keys::SYNC => 1,
+            Keys::SCHEMA_ID => 0,
+        ], $header);
+
         return new Response($header, $body);
     }
 
