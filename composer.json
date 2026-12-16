@@ -15,7 +15,7 @@
         "composer/semver": "^3.3",
         "rybakit/phpunit-extras": "^0.3.0",
         "symfony/expression-language": "^7.0",
-        "tarantool/client": "^0.10 || ^0.11"
+        "tarantool/client": "^0.10 || ^0.11 || ^0.12"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3",
